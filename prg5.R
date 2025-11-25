@@ -1,0 +1,11 @@
+numbers=c(2,4,6,8,10)
+cat("cumulative sum:\n")
+print(cumsum(numbers))
+cat("\n cumulative product:\n")
+print(cumprod(numbers))
+cat("\n minimum value:\n")
+print(min(numbers))
+cat("\n maximum values:\n")
+print(max(numbers))
+print("cumprod numbers")
+

@@ -1,0 +1,22 @@
+Vec = c(10, 20, 30, 40, 50)
+print("vector")
+print(Vec)
+my_list = list(name = "xyz", age = 27, marks = c(85, 90, 95))
+print(list)
+print(my_list)
+mat = matrix(1:9, nrow = 3, ncol = 3)
+print("matrix")
+print(mat)
+arr = array(1:12, dim = c(2, 2, 3))
+print("array")
+print(arr)
+df = data.frame(name = c("abc", "xyz", "efg"),
+                age = c(21, 22, 23),
+                marks = c(85, 90, 95))
+
+print("data frame")
+print(df)
+genders = factor(c("male", "female", "male", "female", "male"))
+print(genders)
+print("levels in factors")
+print(levels(genders))
